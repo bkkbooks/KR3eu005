@@ -1,0 +1,560 @@
+canonical_identifier: bkk:krp/KR3eu005/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eu005/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 原機啟微
+  identifiers:
+    krp: KR3eu005
+  tags:
+    kr-categories: KR3eu
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu005.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eu005_000-jc.yaml, hash: 'sha256:b58a40f6f2e2fbc573fd08045d1d5c649d9c2c3b8ad1f5322b763ff9f7e0eb92'}
+  - {seq: 1, filename: KR3eu005_001-jc.yaml, hash: 'sha256:e381b97dd8855674d5fdddaae94220e275a91b8d8054c8ac2adda43d1447aa38'}
+  - {seq: 3, filename: KR3eu005_003-jc.yaml, hash: 'sha256:3419f76a80690fa390deb45eb6ce1c9b23400592cfada8ae9562540e1c495225'}
+  - {seq: 0, filename: KR3eu005_000-jc.yaml, hash: 'sha256:c80ba9b6eb9035d5c946661503d9c4303d426cd6fb2996aa2d7b487d423fb140'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eu005_000-jc.markers.yaml, hash: 'sha256:e3bece64a81e8d3d9b9afc9127e59fa3d0d97a05e1ae8f097d5ebb54cf94c042'}
+  - {seq: 1, role: markers, filename: assets/KR3eu005_001-jc.markers.yaml, hash: 'sha256:d4899628ceae31c80bfa7c1c93e68fcb65c37ff8f8c6e031488384cdd1d913da'}
+  - {seq: 3, role: markers, filename: assets/KR3eu005_003-jc.markers.yaml, hash: 'sha256:5c0fb9e7ed727bff20d5ab9fe05851fc29aa9a7e0225bbb207698e691bf16edc'}
+  - {seq: 0, role: markers, filename: assets/KR3eu005_000-jc.markers.yaml, hash: 'sha256:e3bece64a81e8d3d9b9afc9127e59fa3d0d97a05e1ae8f097d5ebb54cf94c042'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 620
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 7486
+  label: 卷之上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d2
+    span:
+    - body
+    - 3
+    - 275
+  label: 淫熱反克之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d3
+    span:
+    - body
+    - 275
+    - 787
+  label: 風熱不制之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d4
+    span:
+    - body
+    - 787
+    - 1292
+  label: 七情五賊勞役飢飽之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d5
+    span:
+    - body
+    - 1292
+    - 1685
+  label: 血為邪勝凝而不行之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d6
+    span:
+    - body
+    - 1685
+    - 2175
+  label: 氣為怒傷散而不聚之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d7
+    span:
+    - body
+    - 2175
+    - 2692
+  label: 血氣不分混而遂結之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d8
+    span:
+    - body
+    - 2692
+    - 2919
+  label: 熱積必潰之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d9
+    span:
+    - body
+    - 2919
+    - 3519
+  label: 陽衰不能抗陰之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d10
+    span:
+    - body
+    - 3519
+    - 4190
+  label: 陰弱不能配陽之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d11
+    span:
+    - body
+    - 4190
+    - 4698
+  label: 心火乘金水衰反制之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d12
+    span:
+    - body
+    - 4698
+    - 5123
+  label: 內急外弛之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d13
+    span:
+    - body
+    - 5123
+    - 5493
+  label: 奇經客邪之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d14
+    span:
+    - body
+    - 5493
+    - 5986
+  label: 為物所傷之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d15
+    span:
+    - body
+    - 5986
+    - 6303
+  label: 傷寒愈後之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d16
+    span:
+    - body
+    - 6303
+    - 6580
+  label: 強陽摶實陰之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d17
+    span:
+    - body
+    - 6580
+    - 6823
+  label: 亡血過多之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d18
+    span:
+    - body
+    - 6823
+    - 7173
+  label: 斑疹餘毒之病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eu005_jc_001-d3d19
+    span:
+    - body
+    - 7173
+    - 7486
+  label: 深疳為害之病
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eu005_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 10401
+  label: 卷之下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eu005_jc_003-d4d2
+    span:
+    - body
+    - 3
+    - 493
+  label: 君臣佐使逆從反正說
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eu005_jc_003-d4d3
+    span:
+    - body
+    - 493
+    - 10401
+  label: 附方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.h1s1
+    span:
+    - body
+    - 0
+    - 12233
+  label: 附錄
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d2
+    span:
+    - body
+    - 2
+    - 508
+  label: 論目為血脈之宗
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d3
+    span:
+    - body
+    - 508
+    - 1086
+  label: 論目昏赤腫翳膜皆屬於熱
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d4
+    span:
+    - body
+    - 1086
+    - 1132
+  label: 論眼證分表裡治
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d5
+    span:
+    - body
+    - 1132
+    - 1881
+  label: 論目疾宜出血最急
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d6
+    span:
+    - body
+    - 1881
+    - 2217
+  label: 論內障外障
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d7
+    span:
+    - body
+    - 2217
+    - 2368
+  label: 論瞳子散大
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d8
+    span:
+    - body
+    - 2368
+    - 2533
+  label: 論倒睫赤爛
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d9
+    span:
+    - body
+    - 2533
+    - 2790
+  label: 論目不能遠視為陰氣不足
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d10
+    span:
+    - body
+    - 2790
+    - 2995
+  label: 論目疾分三因
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d11
+    span:
+    - body
+    - 2995
+    - 3123
+  label: 論偷針眼
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d12
+    span:
+    - body
+    - 3123
+    - 4541
+  label: 先哲治驗
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5d13
+    span:
+    - body
+    - 4541
+    - 12233
+  label: 附方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d2
+    span:
+    - body
+    - 4543
+    - 4943
+  label: 治風之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d3
+    span:
+    - body
+    - 4943
+    - 5235
+  label: 治熱之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d4
+    span:
+    - body
+    - 5235
+    - 5739
+  label: 治風熱之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d5
+    span:
+    - body
+    - 5739
+    - 6008
+  label: 理血之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d6
+    span:
+    - body
+    - 6008
+    - 6177
+  label: 理氣之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d7
+    span:
+    - body
+    - 6177
+    - 6492
+  label: 養陽之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d8
+    span:
+    - body
+    - 6492
+    - 6674
+  label: 滋陰之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d9
+    span:
+    - body
+    - 6674
+    - 7328
+  label: 養陽滋陰之劑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d10
+    span:
+    - body
+    - 7328
+    - 7981
+  label: 治障翳諸方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d11
+    span:
+    - body
+    - 7981
+    - 8827
+  label: 點洗諸方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d12
+    span:
+    - body
+    - 8827
+    - 8909
+  label: 灸雀目疳眼法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d13
+    span:
+    - body
+    - 8909
+    - 10114
+  label: 附東垣諸先生治法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d14
+    span:
+    - body
+    - 10114
+    - 10177
+  label: 腎臟風眼
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d15
+    span:
+    - body
+    - 10177
+    - 11597
+  label: 小兒五臟目疾
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d16
+    span:
+    - body
+    - 11597
+    - 11733
+  label: 小兒雀盲眼
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d17
+    span:
+    - body
+    - 11733
+    - 12006
+  label: 小兒肝脾等眼疾
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3eu005_jc_000-d5.d13d18
+    span:
+    - body
+    - 12006
+    - 12233
+  label: 飛絲塵垢入目
+  type: section
+  level: 3
+hash: sha256:3056cc8507badd8601393da25b1cb08548579cf6349a7b8ff323d6bcac46d660
