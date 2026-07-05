@@ -17,14 +17,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eu005_000.yaml, hash: 'sha256:44c8f42a802499c385d15f253eabf54e3b6396a8b3e76520566f64398dc13756'}
-  - {seq: 1, filename: KR3eu005_001.yaml, hash: 'sha256:706666b65d587b77cb1cf40fa764cda3d77166f1677b1a47561560e37aebe58b'}
-  - {seq: 3, filename: KR3eu005_003.yaml, hash: 'sha256:2e259442ce79115984e832d6a5f0eed8640f449531457e5242ba7defdda22fde'}
-  - {seq: 0, filename: KR3eu005_000.yaml, hash: 'sha256:44c8f42a802499c385d15f253eabf54e3b6396a8b3e76520566f64398dc13756'}
+  - {seq: 0, filename: KR3eu005_000.yaml, hash: 'sha256:c80ba9b6eb9035d5c946661503d9c4303d426cd6fb2996aa2d7b487d423fb140'}
+  - {seq: 1, filename: KR3eu005_001.yaml, hash: 'sha256:e381b97dd8855674d5fdddaae94220e275a91b8d8054c8ac2adda43d1447aa38'}
+  - {seq: 3, filename: KR3eu005_003.yaml, hash: 'sha256:3419f76a80690fa390deb45eb6ce1c9b23400592cfada8ae9562540e1c495225'}
+  - {seq: 0, filename: KR3eu005_000.yaml, hash: 'sha256:c80ba9b6eb9035d5c946661503d9c4303d426cd6fb2996aa2d7b487d423fb140'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eu005_000.markers.yaml, hash: 'sha256:968073157f15f950bf3fa6a68c6f4305d406b4f96483f72fcea63a32e9df1779'}
-  - {seq: 1, role: markers, filename: assets/KR3eu005_001.markers.yaml, hash: 'sha256:a19996d03334a72c1c2a2f3c739fbee6c87224fb27ceac737103ac54f6795ed4'}
-  - {seq: 3, role: markers, filename: assets/KR3eu005_003.markers.yaml, hash: 'sha256:411b5be2f6c786f4217f1f67e23390d450d39ba98b72a056f437656e94772217'}
+  - {seq: 0, role: markers, filename: assets/KR3eu005_000.markers.yaml, hash: 'sha256:6e40063052335212f3d8a2bbc1a0364900d204e416793afab6208d59f21a87a6'}
+  - {seq: 1, role: markers, filename: assets/KR3eu005_001.markers.yaml, hash: 'sha256:996844486512fc7a0ce15e8db063419b6fc2823c2b283072c0f8167632362895'}
+  - {seq: 3, role: markers, filename: assets/KR3eu005_003.markers.yaml, hash: 'sha256:e233ff19ce94021802b776467fdc084b64527b11bdeea5f9f622d0513ea40dec'}
 table_of_contents:
 - ref:
     seq: 0
@@ -556,7 +556,4 @@ table_of_contents:
   label: 飛絲塵垢入目
   type: section
   level: 3
-hash: sha256:ae03a2ea2354b23adf60d4a9ab25307f19034d5e1f16ad87878e015cf1fa5fc5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:97eba580f1d5b734e6d1fa98ba8229b2b683ba9bbe4c453c10816322ef882415
